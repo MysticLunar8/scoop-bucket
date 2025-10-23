@@ -1,0 +1,30 @@
+{
+    "version": "5.4.8",
+    "description": "A powerful, efficient, lightweight, embeddable scripting language.",
+    "homepage": "https://www.lua.org",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MysticLunar8/lua/releases/download/v5.4.8/lua-5.4.8-x64.7z",
+            "hash": "sha256:5f510b0756d49d1afbda626ac1d0dc59bc1c06b18c3cdb3e27821a27f6e523be"
+        }
+    },
+    "bin": [
+        "bin\\lua.exe",
+        "bin\\luac.exe"
+    ],
+    "env_set": {
+        "LUA_EXE_PATH": "$dir\\bin",
+        "LUA_CPATH": "$dir\\bin"
+    },
+    "checkver": {
+        "github": "https://github.com/MysticLunar8/lua"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/MysticLunar8/lua/releases/download/v$version/lua-$version-x64.7z"
+            }
+        }
+    }
+}
